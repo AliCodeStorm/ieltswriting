@@ -1,0 +1,32 @@
+{
+  "ieltsCourse": {
+    "lineGraph": {
+      "src": "https://picsum.photos/seed/ielts1/800/500",
+      "aiHint": "line graph"
+    },
+    "barChart": {
+      "src": "https://picsum.photos/seed/ielts2/800/500",
+      "aiHint": "bar chart"
+    },
+    "pieChart": {
+      "src": "https://picsum.photos/seed/ielts3/800/500",
+      "aiHint": "pie chart"
+    },
+    "table": {
+      "src": "https://picsum.photos/seed/ielts4/800/500",
+      "aiHint": "data table"
+    },
+    "processDiagram": {
+      "src": "https://picsum.photos/seed/ielts5/800/500",
+      "aiHint": "process diagram"
+    },
+    "map": {
+      "src": "https://picsum.photos/seed/ielts6/800/500",
+      "aiHint": "comparison map"
+    },
+    "multipleCharts": {
+      "src": "https://picsum.photos/seed/ielts7/800/500",
+      "aiHint": "multiple charts"
+    }
+  }
+}
